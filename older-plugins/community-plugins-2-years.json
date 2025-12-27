@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "nldates-obsidian",
+    "name": "Natural Language Dates",
+    "author": "Argentina Ortega Sainz",
+    "description": "Create date-links based on natural language.",
+    "repo": "argenos/nldates-obsidian"
+  },
+  {
+    "id": "leader-hotkeys-obsidian",
+    "name": "Leader Hotkeys",
+    "author": "Tony Grosinger",
+    "description": "Add leader hotkey support to any command (like tmux or vim).",
+    "repo": "tgrosinger/leader-hotkeys-obsidian"
+  },
+  {
+    "id": "note-refactor-obsidian",
+    "name": "Note Refactor",
+    "author": "James Lynch",
+    "description": "Extract note content into new notes and split notes.",
+    "repo": "lynchjames/note-refactor-obsidian"
+  },
+  {
+    "id": "obsidian-discordrpc",
+    "name": "Discord Rich Presence",
+    "author": "Luke Leppan",
+    "description": "Update your Discord Status to show your friends what you are working on.",
+    "repo": "lukeleppan/obsidian-discordrpc"
+  },
+  {
+    "id": "obsidian-latex-environments",
+    "name": "Latex Environments",
+    "author": "Zach Raines",
+    "description": "Quickly insert and change LaTeX environments within math environments.",
+    "repo": "raineszm/obsidian-latex-environments"
+  },
+  {
+    "id": "cycle-through-panes",
+    "name": "Tab Switcher",
+    "author": "Vinzent & phibr0",
+    "description": "Switch your tabs with Ctrl + Tab in recently used order like in a browser.",
+    "repo": "Vinzent03/tab-switcher"
+  },
+  {
+    "id": "obsidian-latex",
+    "name": "Extended MathJax",
+    "author": "Xavier Denis & Ng Wei En",
+    "description": "Enable additional MathJax packages and adds a global preamble for MathJax.",
+    "repo": "wei2912/obsidian-latex"
+  },
+  {
+    "id": "obsidian-contextual-typography",
+    "name": "Contextual Typography",
+    "author": "mgmeyers",
+    "description": "Add a data-tag-name attribute to all top-level divs in preview mode containing the child's tag name, allowing contextual typography styling.",
+    "repo": "mgmeyers/obsidian-contextual-typography"
+  },
+  {
+    "id": "obsidian-relative-line-numbers",
+    "name": "Relative Line Numbers",
+    "author": "Nadav Spiegelman",
+    "description": "Enable relative line numbers in editor mode.",
+    "repo": "nadavspi/obsidian-relative-line-numbers"
+  },
+  {
+    "id": "obsidian-sort-and-permute-lines",
+    "name": "Sort & Permute lines",
+    "description": "Sort and Permute lines in whole file or selection.",
+    "author": "Vinzent",
+    "repo": "Vinzent03/obsidian-sort-and-permute-lines"
+  },
+  {
+    "id": "things-logbook",
+    "name": "Things Logbook",
+    "author": "Liam Cain",
+    "description": "Sync your Things logbook with your daily notes.",
+    "repo": "liamcain/obsidian-things-logbook"
+  },
+  {
+    "id": "obsidian-plugin-toc",
+    "name": "Table of Contents",
+    "description": "Create a table of contents for a note.",
+    "author": "hipstersmoothie",
+    "repo": "hipstersmoothie/obsidian-plugin-toc"
+  },
+  {
+    "id": "obsidian-plugin-prettier",
+    "name": "Prettier Format",
+    "description": "Opinionated formatting for your notes.",
+    "author": "Andrew Lisowski",
+    "repo": "hipstersmoothie/obsidian-plugin-prettier"
+  },
+  {
+    "id": "obsidian-footnotes",
+    "name": "Footnote Shortcut",
+    "description": "Makes creating footnotes more fun!",
+    "author": "Alexis Rondeau, Micha Brugger",
+    "repo": "MichaBrugger/obsidian-footnotes"
+  },
+  {
+    "id": "obsidian-regex-pipeline",
+    "name": "Regex Pipeline",
+    "description": "Set up custom regex rules to automatically format notes.",
+    "author": "No3371",
+    "repo": "No3371/obsidian-regex-pipeline"
+  },
+  {
+    "id": "juggl",
+    "name": "Juggl",
+    "author": "Emile van Krieken",
+    "description": "Add a completely interactive, stylable and expandable graph view.",
+    "repo": "HEmile/juggl"
+  },
+  {
+    "id": "obsidian-kindle-plugin",
+    "name": "Kindle Highlights",
+    "description": "Sync your Kindle book highlights using your Amazon login or uploading your My Clippings file.",
+    "author": "Hady Osman",
+    "repo": "hadynz/obsidian-kindle-plugin"
+  },
+  {
+    "id": "obsidian-markdown-furigana",
+    "name": "Markdown Furigana",
+    "description": "Display furigana using Markdown syntax.",
+    "author": "Steven Kraft",
+    "repo": "steven-kraft/obsidian-markdown-furigana"
+  },
+  {
+    "id": "obsidian-open-link-with",
+    "name": "Open Link With",
+    "description": "Open external link with specific browser.",
+    "author": "MamoruDS",
+    "repo": "MamoruDS/obsidian-open-link-with"
+  },
+  {
+    "id": "obsidian-zoom",
+    "name": "Zoom",
+    "description": "Zoom into heading and lists.",
+    "author": "Viacheslav Slinko",
+    "repo": "vslinko/obsidian-zoom"
+  },
+  {
+    "id": "metaedit",
+    "name": "MetaEdit",
+    "description": "Manage your metadata.",
+    "author": "Christian B. B. Houmann",
+    "repo": "chhoumann/MetaEdit"
+  },
+  {
+    "id": "obsidian-enhancing-mindmap",
+    "name": "Enhancing Mindmap",
+    "author": "Mark",
+    "description": "Edit mindmaps with Markdown.",
+    "repo": "MarkMindCkm/obsidian-enhancing-mindmap"
+  },
+  {
+    "id": "obsidian-image-uploader",
+    "name": "Image Uploader",
+    "author": "Creling",
+    "description": "Upload the image in your clipboard to any image hosting automatically when pasting.",
+    "repo": "Creling/obsidian-image-uploader"
+  },
+  {
+    "id": "obsidian-paste-to-current-indentation",
+    "name": "Paste Mode",
+    "author": "Jacob Levernier",
+    "description": "Paste content and mark block quotes at any level of indentation.",
+    "repo": "jglev/obsidian-paste-mode"
+  },
+  {
+    "id": "obsidian-daf-yomi",
+    "name": "Daf Yomi",
+    "author": "lyonsquark",
+    "description": "Prepare Daf Yomi notes.",
+    "repo": "lyonsquark/obsidian-daf-yomi"
+  },
+  {
+    "id": "phone-to-roam-to-obsidian",
+    "name": "Phone to Note",
+    "author": "Dylan Garrett",
+    "description": "An unofficial client for phonetonote.com (previously phonetoroam.com).",
+    "repo": "dgarrett/phone-to-roam-to-obsidian"
+  },
+  {
+    "id": "obsidian-toggl-integration",
+    "name": "Toggl Track",
+    "description": "Add integration with the Toggl Track API to manage your timers.",
+    "author": "Maxime Cannoodt",
+    "repo": "mcndt/obsidian-toggl-integration"
+  },
+  {
+    "id": "number-headings-obsidian",
+    "name": "Number Headings",
+    "description": "Automatically number or re-number headings.",
+    "author": "Kevin Albrecht",
+    "repo": "onlyafly/number-headings-obsidian"
+  },
+  {
+    "id": "obsidian-view-mode-by-frontmatter",
+    "name": "Force note view mode",
+    "description": "Force the view mode for a note by using frontmatter: YAML block with 'obsidian_ui_mode' as key.",
+    "author": "Benny Wydooghe",
+    "repo": "bwydoogh/obsidian-force-view-mode-of-note"
+  },
+  {
+    "id": "open-with",
+    "name": "Open with",
+    "author": "phibr0",
+    "description": "Add multiple other programs to open notes with.",
+    "repo": "phibr0/obsidian-open-with"
+  },
+  {
+    "id": "obsidian-rich-links",
+    "name": "Rich Links",
+    "author": "dhamaniasad",
+    "description": "Convert URLs in your notes to rich link previews.",
+    "repo": "dhamaniasad/obsidian-rich-links"
+  },
+  {
+    "id": "luhman",
+    "name": "Luhman",
+    "author": "Dylan Elliott",
+    "description": "Commands for handling a zettelkasten with Luhman-style IDs as filenames.",
+    "repo": "Dyldog/luhman-obsidian-plugin"
+  },
+  {
+    "id": "obsidian-banners",
+    "name": "Banners",
+    "author": "Danny Hernandez",
+    "description": "Add banner images to your notes!",
+    "repo": "noatpad/obsidian-banners"
+  },
+  {
+    "id": "obsidian-stille",
+    "name": "Stille",
+    "author": "Michael Lee",
+    "description": "Focus on your writing, a section at a time.",
+    "repo": "michaellee/stille"
+  },
+  {
+    "id": "obsidian-carry-forward",
+    "name": "Carry-Forward",
+    "author": "Jacob Levernier",
+    "description": "Copy text from a note, linking back to its copied source, or copy a link to a note block.",
+    "repo": "jglev/obsidian-carry-forward"
+  },
+  {
+    "id": "obsidian-task-archiver",
+    "name": "Archiver",
+    "description": "Move completed tasks to an archive with a date tree.",
+    "author": "ivan-lednev",
+    "repo": "ivan-lednev/obsidian-task-archiver"
+  },
+  {
+    "id": "obsidian-prominent-starred-files",
+    "name": "Prominent Bookmarked Files",
+    "description": "Prominently display bookmarked notes in the file explorer.",
+    "author": "Jeremy Valentine",
+    "repo": "javalent/prominent-files"
+  },
+  {
+    "id": "ozanshare-publish",
+    "name": "OzanShare Publish",
+    "description": "Publish your Markdown notes with a single click from your vault. (Closed source)",
+    "author": "Ozan Tellioglu",
+    "repo": "ozntel/ozanshare-publish-plugin"
+  },
+  {
+    "id": "obsidian-editor-shortcuts",
+    "name": "Code Editor Shortcuts",
+    "author": "Tim Hor",
+    "description": "Add keyboard shortcuts (hotkeys) commonly found in code editors such as Visual Studio Code (VS Code) or Sublime Text.",
+    "repo": "timhor/obsidian-editor-shortcuts"
+  },
+  {
+    "id": "obsidian-nomnoml-diagram",
+    "name": "Nomnoml Diagram",
+    "description": "Draw nomnoml diagrams.",
+    "author": "Daeik Kim",
+    "repo": "Daeik/obsidian-nomnoml-diagram"
+  },
+  {
+    "id": "map-of-content",
+    "name": "Map of Content",
+    "description": "Automatically generate a Map of Content for your vault.",
+    "author": "Robin Haupt",
+    "repo": "Robin-Haupt-1/Obsidian-Map-of-Content"
+  },
+  {
+    "id": "prompt",
+    "name": "Prompt",
+    "author": "Hung-Su Nguyen",
+    "description": "Show inspirational prompts, from a prompt file in your vault.",
+    "repo": "hungsu/obsidian-prompt"
+  },
+  {
+    "id": "obsidian-html-tags-autocomplete",
+    "name": "HTML Tags Autocomplete",
+    "description": "Automatically add closing HTML tags.",
+    "author": "bicarlsen",
+    "repo": "bicarlsen/obsidian_html_tags_autocomplete"
+  },
+  {
+    "id": "copy-publish-url",
+    "name": "Publish and GitHub URL",
+    "description": "Copy or open the URL of the corresponding note on your Publish site. You can also open its Git commit history on GitHub.",
+    "author": "kometenstaub",
+    "repo": "kometenstaub/copy-publish-url"
+  },
+  {
+    "id": "obsidian-sentence-navigator",
+    "name": "Sentence Navigator",
+    "author": "Tim Hor & Andrew Brown",
+    "description": "Manipulate sentences as a unit of movement.",
+    "repo": "timhor/obsidian-sentence-navigator"
+  },
+  {
+    "id": "auto-class",
+    "name": "Auto Class",
+    "description": "Automatically apply CSS classes to Markdown views based on a note's path.",
+    "author": "Nathonius",
+    "repo": "nathonius/obsidian-auto-class"
+  },
+  {
+    "id": "reveal-active-file-button",
+    "name": "Reveal Active File Button",
+    "description": "Add a button to the top of the File Explorer, to reveal the active file.",
+    "author": "Clare Macrae",
+    "repo": "claremacrae/reveal-active-file-button-plugin"
+  },
+  {
+    "id": "obsidian-ankibridge",
+    "name": "AnkiBridge",
+    "description": "Yet Another Anki Bridge. Focuses on a strict grammar and integrity of your data.",
+    "author": "JeppeKlitgaard",
+    "repo": "JeppeKlitgaard/ObsidianAnkiBridge"
+  },
+  {
+    "id": "obsidian-tressel",
+    "name": "Tressel Sync",
+    "description": "Official Tressel plugin to sync/export your tweets and threads.",
+    "author": "Tressel",
+    "repo": "tresselteam/obsidian-tressel"
+  },
+  {
+    "id": "link-favicon",
+    "name": "Link Favicons",
+    "description": "See the favicon for a linked website.",
+    "author": "Johannes Theiner",
+    "repo": "joethei/obsidian-link-favicon"
+  },
+  {
+    "id": "obsidian-wordpress",
+    "name": "WordPress",
+    "description": "Publish to WordPress.",
+    "author": "devbean",
+    "repo": "devbean/obsidian-wordpress"
+  },
+  {
+    "id": "obsidian-advanced-slides",
+    "name": "Advanced Slides",
+    "author": "MSzturc",
+    "description": "Create Markdown-based presentations.",
+    "repo": "MSzturc/obsidian-advanced-slides"
+  },
+  {
+    "id": "quoth",
+    "name": "Quoth",
+    "description": "More flexible embedding. Embed precise selections, inline embeds, optionally include author and title.",
+    "author": "Eric Rykwalder",
+    "repo": "erykwalder/quoth"
+  },
+  {
+    "id": "obsidian-wrap-with-shortcuts",
+    "name": "Wrap with shortcuts",
+    "description": "Wrap selected text in custom tags with shortcuts. E.g.: underline, sub, ruby(フリガナ).",
+    "author": "Manic Chuang",
+    "repo": "manic/obsidian-wrap-with-shortcuts"
+  },
+  {
+    "id": "obsidian-completr",
+    "name": "Completr",
+    "author": "tth05",
+    "description": "Advanced auto-completion for LaTeX, frontmatter, and standard writing.",
+    "repo": "tth05/obsidian-completr"
+  },
+  {
+    "id": "obsidian-file-info-plugin",
+    "name": "File Info Panel",
+    "description": "Create a File Info view that displays the active file's date created, date modified, file size, and links to open the file in its native application and to open the file's folder.",
+    "author": "CattailNu",
+    "repo": "CattailNu/obsidian-file-info-panel-plugin"
+  },
+  {
+    "id": "copy-as-html",
+    "name": "Copy as HTML",
+    "author": "Bailey Jennings",
+    "description": "Convert the selected Markdown to HTML and copy it to the clipboard.",
+    "repo": "jenningsb2/copy-as-html"
+  },
+  {
+    "id": "obsidian-better-command-palette",
+    "name": "Better Command Palette",
+    "author": "Alex Bieg",
+    "description": "A command palette that does all of the things you want it to do.",
+    "repo": "AlexBieg/obsidian-better-command-palette"
+  },
+  {
+    "id": "settings-search",
+    "name": "Settings Search",
+    "author": "Jeremy Valentine",
+    "description": "Globally search settings.",
+    "repo": "javalent/settings-search"
+  },
+  {
+    "id": "obsidian-remember-file-state",
+    "name": "Remember File State",
+    "author": "Ludovic Chabant",
+    "description": "Remember cursor position, selection, scrolling, and more for each file.",
+    "repo": "ludovicchabant/obsidian-remember-file-state"
+  },
+  {
+    "id": "obsidian-full-calendar",
+    "name": "Full Calendar",
+    "author": "Davis Haupt (@davish)",
+    "description": "Keep events and manage your calendar alongside all your other notes in your vault.",
+    "repo": "obsidian-community/obsidian-full-calendar"
+  },
+  {
+    "id": "creases",
+    "name": "Creases",
+    "author": "Liam Cain",
+    "description": "Tools for effectively folding Markdown sections.",
+    "repo": "liamcain/obsidian-creases"
+  },
+  {
+    "id": "obsidian-matrix",
+    "name": "Matrix",
+    "author": "Jonas Mohr",
+    "description": "Utility to easily create LaTeX matrices.",
+    "repo": "MohrJonas/obsidian-matrix"
+  },
+  {
+    "id": "fleeting-notes-obsidian",
+    "name": "Fleeting Notes Sync",
+    "author": "Matthew Wong",
+    "description": "Sync Fleeting Notes with Obsidian.",
+    "repo": "fleetingnotes/fleeting-notes-obsidian"
+  },
+  {
+    "id": "obsidian-chat-view",
+    "name": "Chat View",
+    "author": "Aditya Majethia",
+    "description": "Chat View lets you quickly and easily create elegant Chat UIs in your Markdown Files.",
+    "repo": "adifyr/obsidian-chat-view"
+  },
+  {
+    "id": "obsidian-doubleshift",
+    "name": "Doubleshift",
+    "author": "Qwyntex",
+    "description": "Open the command palette by pressing Shift (or any other key) twice like in IntelliJ and create your own shortcuts.",
+    "repo": "Qwyntex/doubleshift"
+  },
+  {
+    "id": "obsidian-google-tasks",
+    "name": "Google Tasks",
+    "author": "YukiGasai",
+    "description": "Interact with your Google Tasks.",
+    "repo": "YukiGasai/obsidian-google-tasks"
+  },
+  {
+    "id": "obsidian-paste-image-rename",
+    "name": "Paste image rename",
+    "author": "Reorx",
+    "description": "Rename image after pasting, support name pattern and auto renaming.",
+    "repo": "reorx/obsidian-paste-image-rename"
+  },
+  {
+    "id": "obsidian-rewarder",
+    "name": "Rewarder",
+    "author": "Gustav Gnosspelius",
+    "description": "Reward yourself for completing tasks/todos, highly configurable.",
+    "repo": "Gnopps/obsidian-rewarder"
+  },
+  {
+    "id": "obsidian-calibre-plugin",
+    "name": "Calibre",
+    "description": "Access your Calibre libraries and read books directly in Obsidian.",
+    "author": "caronchen",
+    "repo": "caronchen/obsidian-calibre-plugin"
+  },
+  {
+    "id": "obsidian-paste-png-to-jpeg",
+    "name": "Paste image Png to Jpeg",
+    "author": "musug",
+    "description": "Screenshot png to jpeg and compress and rename.",
+    "repo": "musug/obsidian-paste-png-to-jpeg"
+  },
+  {
+    "id": "local-quotes",
+    "name": "Local Quotes",
+    "author": "sundevista",
+    "description": "Collect your quotes from all over the vault and embed them in different locations and watch them refreshing in real-time.",
+    "repo": "sundevista/local-quotes"
+  },
+  {
+    "id": "obsidian-sequence-hotkeys",
+    "name": "Sequence Hotkeys",
+    "author": "Ruan Moolman",
+    "description": "Set hotkeys with key sequences instead of a single chord.",
+    "repo": "moolmanruan/obsidian-sequence-hotkeys"
+  },
+  {
+    "id": "obsidian-advanced-codeblock",
+    "name": "Advanced Codeblock",
+    "author": "Lijyze",
+    "description": "Add additional features to code blocks.",
+    "repo": "lijyze/obsidian-advanced-codeblock"
+  },
+  {
+    "id": "obsidian-to-notion",
+    "name": "Share to Notion",
+    "author": "Easychris",
+    "description": "Share files to Notion with the Notion API.",
+    "repo": "EasyChris/obsidian-to-notion"
+  },
+  {
+    "id": "scroll-speed",
+    "name": "Scroll Speed",
+    "author": "Florian Ludewig",
+    "description": "Change the scroll speed.",
+    "repo": "flolu/obsidian-scroll-speed"
+  },
+  {
+    "id": "ninja-cursor",
+    "name": "Ninja Cursor",
+    "author": "vorotamoroz",
+    "description": "Enhance cursor visibility.",
+    "repo": "vrtmrz/ninja-cursor"
+  },
+  {
+    "id": "OA-file-hider",
+    "name": "File Hider",
+    "author": "Oliver Akins",
+    "description": "Hide files and folders from the file explorer.",
+    "repo": "Eldritch-Oliver/file-hider"
+  },
+  {
+    "id": "obsidian-path-finder",
+    "name": "Path Finder",
+    "author": "jerrywcy",
+    "description": "Find all paths between two notes and render them as graph or text.",
+    "repo": "jerrywcy/obsidian-path-finder"
+  },
+  {
+    "id": "better-inline-fields",
+    "name": "Better Inline Fields",
+    "author": "David Sarman",
+    "description": "Enhance Dataview-style inline fields.",
+    "repo": "dsarman/better-inline-fields"
+  },
+  {
+    "id": "obsidian-open-file-by-magic-date",
+    "name": "Open File by Magic Date",
+    "author": "simplgy",
+    "description": "Define a hotkey and Moment.js pattern for the file that is most important to you (eg: your daily/weekly/monthly note).",
+    "repo": "SimplGy/obsidian-open-file-by-magic-date"
+  },
+  {
+    "id": "obsidian-quickshare",
+    "name": "QuickShare",
+    "author": "Maxime Cannoodt (@mcndt)",
+    "description": "Securely share your notes with one click. Notes are end-to-end encrypted. No API keys or configuration required.",
+    "repo": "mcndt/obsidian-quickshare"
+  },
+  {
+    "id": "obsidian-bulk-rename-plugin",
+    "name": "Bulk Rename",
+    "author": "Oleg Lustenko",
+    "description": "Rename files based on a pattern.",
+    "repo": "OlegLustenko/obsidian-bulk-rename"
+  },
+  {
+    "id": "obsidian-open-in-other-editor",
+    "name": "Open In Other Editor",
+    "author": "Yekingyan",
+    "description": "Open current active file in gVim or VS Code.",
+    "repo": "yekingyan/obsidian-open-in-other-editor"
+  },
+  {
+    "id": "obsidian-simple-mention",
+    "name": "Simple Mention",
+    "author": "der-tobi",
+    "description": "Get highlighted mentions and mention suggestions. Find all occurrences of a mention.",
+    "repo": "der-tobi/obsidian-simple-mention"
+  },
+  {
+    "id": "obsidian-day-and-night",
+    "name": "Day and Night",
+    "author": "Kevin Patel",
+    "description": "Automatically toggle themes between day theme and night theme on a set time schedule.",
+    "repo": "CyberT17/obsidian-day-and-night"
+  },
+  {
+    "id": "obsidian-copy-search-url",
+    "name": "Copy Search URL",
+    "author": "Carlo Zottmann",
+    "description": "Add a button to the search view to copy the search URL.",
+    "repo": "czottmann/obsidian-copy-search-url"
+  },
+  {
+    "id": "obsidian-table-generator",
+    "name": "Table Generator",
+    "author": "Boninall",
+    "description": "Generate Markdown tables quickly like Typora.",
+    "repo": "Quorafind/Obsidian-Table-Generator"
+  },
+  {
+    "id": "influx",
+    "name": "Influx",
+    "author": "Jens M Gleditsch",
+    "description": "A bullet journaling plugin that aggregates a terse stream of backlinked clippings in the footer of notes.",
+    "repo": "jensmtg/influx"
+  },
+  {
+    "id": "obsidian-week-planner",
+    "name": "Week Planner",
+    "description": "Define commands for creating planning documents and moving tasks between them.",
+    "author": "Ralf Wirdemann",
+    "repo": "rwirdemann/obsidian-week-planner"
+  },
+  {
+    "id": "obsidian-dynamic-background",
+    "name": "Dynamic Background",
+    "author": "Samuel Song",
+    "description": "Adding dynamic background effects to the editor.",
+    "repo": "samuelsong70/obsidian-dynamic-background"
+  },
+  {
+    "id": "tag-summary-plugin",
+    "name": "Tag Summary",
+    "author": "J.D Gauchat",
+    "description": "Create summaries with paragraphs or blocks of text that share the same tag(s).",
+    "repo": "macrojd/tag-summary"
+  },
+  {
+    "id": "obsidian-mtg",
+    "name": "MtG",
+    "author": "omardelarosa",
+    "description": "Manage Magic: The Gathering decks and card lists as notes.",
+    "repo": "omardelarosa/obsidian-mtg"
+  },
+  {
+    "id": "mathpad",
+    "name": "Mathpad",
+    "author": "Gabriele Cannata",
+    "description": "Computer algebra system and calculator.",
+    "repo": "Canna71/obsidian-mathpad"
+  },
+  {
+    "id": "obsidian-new-note-new-window",
+    "name": "New Note New Window",
+    "author": "Pedro Reyes",
+    "description": "Easily open new notes in a floating window.",
+    "repo": "Pr0dt0s/new-note-new-window"
+  },
+  {
+    "id": "obsidian-awesome-flashcard",
+    "name": "Awesome Flashcard",
+    "author": "AwesomeDog",
+    "description": "Handy Anki integration.",
+    "repo": "AwesomeDog/obsidian-awesome-flashcard"
+  },
+  {
+    "id": "obsidian-old-note-admonitor",
+    "name": "Old Note Admonitor",
+    "description": "Show warnings if the note has not been updated for over specific days.",
+    "author": "tadashi-aikawa",
+    "repo": "tadashi-aikawa/obsidian-old-note-admonitor"
+  },
+  {
+    "id": "obsidian-chorded-hotkeys",
+    "name": "Chorded Hotkeys",
+    "description": "Type multiple letters at the same time to trigger text insertion, template insertion, or command execution.",
+    "author": "Trey Connor Meyers",
+    "repo": "ConnorMeyers/obsidian-chorded-hotkeys"
+  },
+  {
+    "id": "3d-graph",
+    "name": "3D Graph",
+    "author": "Alexander Weichart",
+    "description": "Add a 3D graph view.",
+    "repo": "AlexW00/obsidian-3d-graph"
+  },
+  {
+    "id": "obsidian-code-preview",
+    "name": "Code Preview",
+    "author": "Hank",
+    "description": "Code block preview by file path.",
+    "repo": "hankjs/obsidian-code-preview"
+  },
+  {
+    "id": "obsidian-toggle-meta-yaml-plugin",
+    "name": "Toggle Meta Yaml",
+    "author": "hua",
+    "description": "Toggle metadata YAML.",
+    "repo": "hua03/obsidian-toggle-meta-yaml-plugin"
+  },
+  {
+    "id": "auto-glossary",
+    "name": "Auto Glossary",
+    "author": "Ennio Italiano",
+    "description": "Automatically create a glossary of files, an index of files, or both.",
+    "repo": "ennioitaliano/obsidian-auto-glossary"
+  },
+  {
+    "id": "samepage",
+    "name": "SamePage",
+    "description": "Official SamePage client, the intra tool-for-thought protocol.",
+    "author": "SamePage",
+    "repo": "samepage-network/obsidian-samepage"
+  },
+  {
+    "id": "writing",
+    "name": "Writing",
+    "author": "johackim",
+    "description": "Write and format your next book.",
+    "repo": "johackim/obsidian-writing"
+  },
+  {
+    "id": "obsidian-stylist",
+    "name": "Stylist",
+    "author": "ixth",
+    "description": "Add classes and styles on Markdown blocks.",
+    "repo": "ixth/obsidian-stylist"
+  },
+  {
+    "id": "chord-lyrics",
+    "name": "Chord Lyrics",
+    "author": "nevernotmove",
+    "description": "Display chord names over lyrics. Supports line wrapping, section headers and auto-detection.",
+    "repo": "nevernotmove/obsidian-chordlyrics"
+  },
+  {
+    "id": "crumbs-obsidian",
+    "name": "Crumbs",
+    "author": "Tony Grosinger",
+    "description": "Breadcrumb navigation.",
+    "repo": "tgrosinger/crumbs-obsidian"
+  },
+  {
+    "id": "d2-obsidian",
+    "name": "D2",
+    "description": "Official D2 plugin. D2 is a modern diagram scripting language that turns text to diagrams.",
+    "author": "Terrastruct",
+    "repo": "terrastruct/d2-obsidian"
+  },
+  {
+    "id": "canvas-presentation",
+    "name": "Canvas Presentation",
+    "description": "Display cards based on sequence.",
+    "author": "Boninall",
+    "repo": "Quorafind/Obsidian-Canvas-Presentation"
+  },
+  {
+    "id": "obsidian-paste-as-html",
+    "name": "Paste As HTML",
+    "author": "maotong06",
+    "description": "Paste As HTML, Keep the original CSS style. Paste from web browser.",
+    "repo": "maotong06/obsidian-paste-as-html-plugin"
+  },
+  {
+    "id": "obsidian-basetag",
+    "name": "Base Tag Renderer",
+    "author": "Darren Kuro",
+    "description": "Render the basename of tags in preview mode.",
+    "repo": "darrenkuro/obsidian-basetag"
+  },
+  {
+    "id": "todo-sort",
+    "name": "Todo sort",
+    "description": "Sort todos by completion status.",
+    "author": "Ryan Gomba",
+    "repo": "ryangomba/obsidian-todo-sort"
+  },
+  {
+    "id": "obsidian-wordy",
+    "name": "Wordy",
+    "author": "nqthqn",
+    "description": "Thesaurus, Rhymes and more using the Datamuse API. Find related words easily.",
+    "repo": "nqthqn/obsidian-wordy"
+  },
+  {
+    "id": "obsidian-wakatime",
+    "name": "WakaTime",
+    "description": "Automatic time tracking and metrics generated from your usage activity.",
+    "author": "WakaTime",
+    "repo": "wakatime/obsidian-wakatime"
+  },
+  {
+    "id": "gpt3-notes",
+    "name": "GPT Notes",
+    "author": "micahke",
+    "description": "Generate notes on any subject using OpenAI's GPT-3.5 and GPT-4 language models.",
+    "repo": "micahke/obsidian-gpt3-notes"
+  },
+  {
+    "id": "obsidian-audio-notes",
+    "name": "Audio Notes",
+    "author": "Jason Maldonis",
+    "description": "Create notes for podcasts and audio files, and automatically generate transcripts while listening so you can quickly take notes on the best parts of the podcast.",
+    "repo": "jjmaldonis/obsidian-audio-notes"
+  },
+  {
+    "id": "boost-link-suggestions",
+    "name": "Boost Link Suggestions",
+    "author": "Jacob Levernier",
+    "description": "Alternative inline link suggester that orders results by link count and manual boosts.",
+    "repo": "jglev/obsidian-boost-link-suggestions"
+  },
+  {
+    "id": "obsidian-file-color",
+    "name": "File Color",
+    "author": "ecustic",
+    "description": "Set colors on folders and files in the file tree.",
+    "repo": "ecustic/obsidian-file-color"
+  },
+  {
+    "id": "file-chucker",
+    "name": "File Chucker",
+    "description": "Quickly move a file to a new or existing folder, then open the next file.",
+    "author": "Ken Lim",
+    "repo": "kenlim/file-chucker-plugin"
+  },
+  {
+    "id": "quote-share",
+    "name": "Quote Share",
+    "author": "DuocNV",
+    "description": "Easily generate beautiful gradient images from text and share them on social media.",
+    "repo": "nguyenvanduocit/quote-share"
+  },
+  {
+    "id": "obsidian-contacts",
+    "name": "Contacts",
+    "description": "Manage and organize contacts.",
+    "author": "vbeskrovnov",
+    "repo": "vbeskrovnov/obsidian-contacts"
+  },
+  {
+    "id": "obsidian-vega",
+    "name": "Vega Visualizations",
+    "author": "Justin Kim",
+    "description": "Create highly-customizable data visualizations like line charts and scatter plots using Vega or Vega-Lite.",
+    "repo": "Justin-J-K/obsidian-vega"
+  },
+  {
+    "id": "short-internal-links-to-headings",
+    "name": "Short links",
+    "description": "Display short internal links to files, notes, headings, and blocks.",
+    "author": "Scott Moore",
+    "repo": "scottwillmoore/obsidian-short-links"
+  },
+  {
+    "id": "s3-attachments-storage",
+    "name": "S3 attachments storage",
+    "author": "TechTheAwesome",
+    "description": "Storage and retrieval of media attachments on S3 compatible services.",
+    "repo": "ttax00/obsidian-s3"
+  },
+  {
+    "id": "order-list",
+    "name": "Order List",
+    "author": "Henry Gustafson",
+    "description": "Add 'Order selected list' command to take the selected list and order it by the number at the end.",
+    "repo": "lizard-heart/obsidian-order-list-plugin"
+  },
+  {
+    "id": "obsidian-plugin-groups",
+    "name": "Plugin Groups",
+    "description": "Manage your Plugins with groups: Enable & disable multiple plugins at once or delay their startup to speed up your Obsidian start up time.",
+    "author": "Mocca101",
+    "repo": "Mocca101/obsidian-plugin-groups"
+  },
+  {
+    "id": "obsidian-canvas-conversation",
+    "name": "Canvas Conversation",
+    "description": "Create a canvas conversation using ChatGPT.",
+    "author": "André Baltazar",
+    "repo": "AndreBaltazar8/obsidian-canvas-conversation"
+  },
+  {
+    "id": "tor2e-statblocks",
+    "name": "The One Ring 2E Statblocks",
+    "author": "Michael Hansen",
+    "description": "Render NPC and adversary statblocks for The One Ring 2E roleplaying game.",
+    "repo": "modality/obsidian-the-one-ring-2e-statblocks"
+  },
+  {
+    "id": "obsidian-custom-file-extensions-plugin",
+    "name": "Custom File Extensions and Types",
+    "author": "MeepTech",
+    "description": "Simple and modular control over what views open what file extensions from the app settings.",
+    "repo": "MeepTech/obsidian-custom-file-extensions-plugin"
+  },
+  {
+    "id": "link-exploder",
+    "name": "Link Exploder",
+    "author": "Ben Hughes",
+    "description": "Link Exploder creates a canvas from a note, embedding it's incoming (i.e. backlinks) and outgoing links onto the canvas (as well as the their linked notes).",
+    "repo": "benhughes/obsidian-link-exploder"
+  },
+  {
+    "id": "antidote-grammar-checker-integration",
+    "name": "Antidote Grammar Checker Integration",
+    "author": "Heziode",
+    "description": "Unofficial integration of Antidote, a powerful English and French grammar checker.",
+    "repo": "Heziode/obsidian-antidote"
+  },
+  {
+    "id": "canvas-filter",
+    "name": "Canvas Filter",
+    "author": "Ivan Koshelev",
+    "description": "Filter Canvas to only show items of specific color, tags or only connected to currently selected node.",
+    "repo": "IKoshelev/Obsidian-Canvas-Filter"
+  },
+  {
+    "id": "note-aliases",
+    "name": "Note aliases",
+    "author": "Pulsovi",
+    "description": "Manage aliases of notes.",
+    "repo": "pulsovi/obsidian-note-aliases"
+  },
+  {
+    "id": "obs-text-wrapper",
+    "name": "Text Wrapper",
+    "author": "smx0",
+    "description": "Quickly wrap selected text with HTML tags by using a shortcut or from the command palette.",
+    "repo": "smx0/obs-text-wrapper"
+  },
+  {
+    "id": "kill-and-yank",
+    "name": "Kill and Yank",
+    "author": "INOUE Takuya",
+    "description": "Enable kill and yank (like Emacs) in the editor.",
+    "repo": "inouetakuya/obsidian-kill-and-yank"
+  },
+  {
+    "id": "habit-calendar",
+    "name": "Habit Calendar",
+    "author": "Hedonihilist",
+    "description": "Monthly Habit Calendar for DataviewJS. Render a calendar inside DataviewJS code block, showing your habit status within a month.",
+    "repo": "hedonihilist/obsidian-habit-calendar"
+  },
+  {
+    "id": "custom-classes",
+    "name": "Custom Classes",
+    "description": "Add your own HTML classes to chosen Markdown elements directly from your notes.",
+    "author": "Lila Rest",
+    "repo": "LilaRest/obsidian-custom-classes"
+  },
+  {
+    "id": "babashka",
+    "name": "Babashka",
+    "description": "Evaluate Clojure(Script) code blocks in Babashka.",
+    "author": "Filipe Silva",
+    "repo": "filipesilva/obsidian-babashka"
+  },
+  {
+    "id": "text-progress-bar",
+    "name": "Text Progress Bar",
+    "author": "Michael Adams",
+    "description": "Display low-fi text progress bars in your notes.",
+    "repo": "michaeladams/obsidian-text-progress-bar"
+  },
+  {
+    "id": "material-symbols",
+    "name": "Material Symbols",
+    "author": "Cristoph Berane",
+    "description": "Add Google's Material Symbols (outlined).",
+    "repo": "cberane/obsidian-material-symbols"
+  },
+  {
+    "id": "awesome-reader",
+    "name": "Awesome Reader",
+    "author": "AwesomeDog",
+    "description": "Add support for multiple ebook formats. Remember reading progress and create notes from the table of contents.",
+    "repo": "AwesomeDog/obsidian-awesome-reader"
+  },
+  {
+    "id": "latex-algorithms",
+    "name": "LaTeX Algorithms",
+    "author": "SamZhang02",
+    "description": "Facilitate writing algorithm blocks in LaTeX.",
+    "repo": "SamZhang02/obsidian-latex-algorithms"
+  },
+  {
+    "id": "open-files-with-commands",
+    "name": "Open files with commands",
+    "description": "Create commands that only open one file at the time and that can be used with the commander plugin.",
+    "author": "Lost Paul",
+    "repo": "LostPaul/ob-open-files-with-commands"
+  },
+  {
+    "id": "no-empty-windows",
+    "name": "No Empty Windows",
+    "description": "Close the window with cmd+W on macOS when the last tab is closed.",
+    "author": "L Fahn-Lai",
+    "repo": "popscallion/obsidian-no-empty-windows"
+  },
+  {
+    "id": "marp",
+    "name": "Marp",
+    "description": "Create slide decks in Markdown with Marp.",
+    "author": "JichouP",
+    "repo": "JichouP/obsidian-marp-plugin"
+  },
+  {
+    "id": "apple-books-highlights",
+    "name": "Apple Books Highlights",
+    "author": "Atif Afzal",
+    "description": "Sync your Apple Books highlights automatically.",
+    "repo": "atfzl/obsidian-apple-books-plugin"
+  },
+  {
+    "id": "msg-handler",
+    "name": "MSG Handler",
+    "description": "Easily display and search MSG files from Outlook in your vault.",
+    "author": "Ozan Tellioglu",
+    "repo": "ozntel/obsidian-msg-handler"
+  },
+  {
+    "id": "aw-watcher-obsidian",
+    "name": "ActivityWatch",
+    "author": "Grimmauld",
+    "description": "Integrate with ActivityWatch to allow detailed tracking of time spent in Obsidian.",
+    "repo": "LordGrimmauld/aw-watcher-obsidian"
+  },
+  {
+    "id": "vextab",
+    "name": "Vextab",
+    "author": "Luis Guzman",
+    "description": "Render guitar tablature and music notation using Vextab.",
+    "repo": "luigman/obsidian-vextab"
+  },
+  {
+    "id": "callout-integrator",
+    "author": "Cleoche",
+    "name": "Callout Integrator",
+    "description": "Integrate long blocks of text into callouts.",
+    "repo": "Cleoche/obsidian-callout-integrator"
+  },
+  {
+    "id": "emoji-magic",
+    "name": "Emoji Magic",
+    "author": "simplgy",
+    "description": "Easily add emoji, with a powerful keyword search.",
+    "repo": "SimplGy/obsidian-emoji-magic"
+  },
+  {
+    "id": "optimize-canvas-connections",
+    "name": "Optimize Canvas Connections",
+    "author": "Félix Chénier",
+    "description": "Declutter a canvas by reconnecting notes using their nearest edges.",
+    "repo": "felixchenier/obsidian-optimize-canvas-connections"
+  },
+  {
+    "id": "emoji-titler",
+    "name": "Emoji Titler",
+    "description": "Easily insert an emoji in the title using a keyboard shortcut.",
+    "author": "Hyeonseo Nam",
+    "repo": "HyeonseoNam/obsidian-emoji-titler"
+  },
+  {
+    "id": "ibook",
+    "name": "ibook",
+    "description": "Export your Apple iBook highlights and annotations into your vault.",
+    "author": "bingryan",
+    "repo": "bingryan/obsidian-ibook-plugin"
+  },
+  {
+    "id": "floating-highlights",
+    "name": "Floating Highlights",
+    "author": "Karthik S Raju",
+    "description": "Adding animations to focus more on the highlights as you scroll down while in reading mode.",
+    "repo": "KarthikRaju391/obsidian-float"
+  },
+  {
+    "id": "zen",
+    "name": "Zen",
+    "author": "Maxymillion",
+    "description": "Add a focus mode.",
+    "repo": "Maxymillion/zen"
+  },
+  {
+    "id": "open-in-new-tab",
+    "name": "Open In New Tab",
+    "author": "patleeman",
+    "description": "Open files in new tabs.",
+    "repo": "patleeman/obsidian-open-in-new-tab"
+  },
+  {
+    "id": "commando-command-repeater",
+    "name": "Commando",
+    "description": "Enable repeated calls of a command using defined or per-invocation values.",
+    "author": "qaptoR",
+    "repo": "qaptoR/Commando"
+  },
+  {
+    "id": "file-publisher",
+    "name": "File Publisher",
+    "description": "Publish a file to a given POST API.",
+    "author": "Devin Sackett",
+    "repo": "yiglas/obsidian-file-publisher"
+  },
+  {
+    "id": "gene-ai",
+    "name": "Gene 🧬",
+    "author": "Matiss Jurevics",
+    "description": "Generate text using the OpenAI API.",
+    "repo": "MatissJurevics/Gene-AI"
+  },
+  {
+    "id": "latex-to-unicode",
+    "name": "LaTeX to Unicode converter",
+    "description": "Convert LaTeX commands into unicode sequences.",
+    "author": "fjdu",
+    "repo": "fjdu/obsidian-latex-unicode"
+  },
+  {
+    "id": "focus-active-sentence",
+    "name": "Focus Active Sentence",
+    "description": "Highlight the sentence the cursor is currently resting on.",
+    "author": "artisticat",
+    "repo": "artisticat1/focus-active-sentence"
+  },
+  {
+    "id": "brainframe",
+    "name": "Brainframe",
+    "description": "Tools to make Obsidian more into our second brains.",
+    "author": "pedersen",
+    "repo": "pedersen/obsidian-brainframe"
+  },
+  {
+    "id": "source-code-note",
+    "name": "Source Code Note",
+    "description": "Organize source code note easily.",
+    "author": "Waiting",
+    "repo": "waiting0324/obsidian-code-note"
+  },
+  {
+    "id": "jelly-snippets",
+    "name": "Jelly Snippets",
+    "author": "Spencer Gouw",
+    "description": "A simple text snippets plugin.",
+    "repo": "rabirabirara/obsidian-jelly-snippets"
+  },
+  {
+    "id": "prioritize",
+    "name": "Prioritize",
+    "author": "EloiMusk",
+    "description": "Prioritize your tasks and notes.",
+    "repo": "Tekknoman/obsidian-prio-plugin"
+  },
+  {
+    "id": "meld-build",
+    "name": "Meld Build",
+    "description": "Write and execute (sandboxed) JavaScript to render templates, query DataView and create dynamic notes.",
+    "author": "meld-cp",
+    "repo": "meld-cp/obsidian-build"
+  },
+  {
+    "id": "page-properties",
+    "name": "Page Properties",
+    "author": "Anton Bualkh",
+    "description": "Add page properties similar to Logseq.",
+    "repo": "necauqua/obsidian-page-properties"
+  },
+  {
+    "id": "testing-vault",
+    "name": "Testing Vault",
+    "description": "Randomized vault generator with links between notes, frontmatter, tags, orphan and leaf notes.",
+    "author": "Michael Pedersen",
+    "repo": "pedersen/obsidian-testing-vault"
+  },
+  {
+    "id": "x86-flow-graphing",
+    "name": "x86 Assembly Flow Graphing",
+    "author": "icebear",
+    "description": "Convert well formatted x86 assembly into appropriate flow graphs using Obsidian canvases.",
+    "repo": "dwolfe884/obsidian-x86-flow-graph"
+  },
+  {
+    "id": "unfilled-stats-highlighter",
+    "name": "Unfilled Stats Highlighter",
+    "description": "Streamline your stat/habit tracking process by automatically identifying and prefixing unfilled stats, making them easier to spot and fill out.",
+    "author": "Zachary Hynes",
+    "repo": "White7292/obsidian-hd-unfilled-stats-highlighter"
+  },
+  {
+    "id": "gpt-assistant",
+    "name": "GPT Assistant",
+    "description": "Use a GPT-3 based model on your notes and get personalized answers from your knowledge base.",
+    "author": "M7mdisk",
+    "repo": "M7mdisk/obsidian-gpt"
+  },
+  {
+    "id": "get-stock-information",
+    "name": "Get Stock Information",
+    "description": "Take a stock symbol and returns a callout block with the latest stock information.",
+    "author": "Mike Jongbloet",
+    "repo": "mikejongbloet/obsidian-get-stock-information"
+  },
+  {
+    "id": "frontmatter-alias-display",
+    "name": "Frontmatter Alias Display",
+    "author": "muhammadv-i",
+    "description": "Show frontmatter aliases as display names in the File Explorer.",
+    "repo": "notmuhammad/obsidian-frontmatter-alias-display"
+  },
+  {
+    "id": "character-insertion",
+    "name": "Character Insertion",
+    "description": "Insert a specified symbol under the cursor.",
+    "author": "TakamiChie",
+    "repo": "TakamiChie/Obsidian_CharacterInsertionPlugin"
+  },
+  {
+    "id": "colorful-note-borders",
+    "name": "Colorful Note Borders",
+    "description": "Add customizable colorful borders to notes based on folder location or frontmatter metadata, enhancing visual organization.",
+    "author": "rusi",
+    "repo": "rusi/obsidian-colorful-note-borders"
+  },
+  {
+    "id": "tab-rotator",
+    "name": "Tab Rotator",
+    "author": "Steven Jin",
+    "description": "Rotate opened files to the left or right with a specified interval.",
+    "repo": "autohub7/obsidian-tab-rotator"
+  },
+  {
+    "id": "bulkopen-selected-links",
+    "name": "Bulk open selected links",
+    "author": "Steven Jin",
+    "description": "Easily open all selected links in edit mode.",
+    "repo": "autohub7/obsidian-open-selected-links"
+  },
+  {
+    "id": "select-current-line",
+    "name": "Select current line",
+    "author": "Gokul",
+    "description": "Select the current line where the cursor is placed. Press 'ESC' key to select.",
+    "repo": "gokulk16/select-current-line-plugin"
+  },
+  {
+    "id": "draw-harada-method",
+    "name": "Draw Harada Method",
+    "author": "yildbs",
+    "description": "Draw the harada method. Create your own 1 goal, 8 plans, and 64 actions!",
+    "repo": "yildbs/obsidian-harada-method-plugin"
+  },
+  {
+    "id": "cron",
+    "name": "Cron",
+    "author": "Callum Loh",
+    "description": "Simple CRON / scheduler to regularly run user scripts or commands.",
+    "repo": "cdloh/obsidian-cron"
+  },
+  {
+    "id": "tray",
+    "name": "Tray",
+    "author": "dragonwocky",
+    "description": "Run Obsidian from the system tray for customisable window management and global quick notes.",
+    "repo": "dragonwocky/obsidian-tray"
+  },
+  {
+    "id": "dynamic-timetable",
+    "name": "Dynamic Timetable",
+    "description": "Calculate the estimated time of completion from the estimated time of the task and dynamically create a timetable.",
+    "author": "L7Cy",
+    "repo": "L7Cy/obsidian-dynamic-timetable"
+  },
+  {
+    "id": "obsidian-soomda",
+    "name": "Soomda",
+    "author": "Michael Lee",
+    "description": "Quickly hide your sidebars.",
+    "repo": "michaellee/soomda"
+  },
+  {
+    "id": "quickly",
+    "name": "Quickly",
+    "author": "Sparsh Yadav",
+    "description": "Quickly navigate and create notes through OS shortcut keys.",
+    "repo": "tmfelwu/obsidian-inbox"
+  },
+  {
+    "id": "hk-code-block",
+    "name": "HK Code Block",
+    "author": "Heekang Park",
+    "description": "Improve the display of code blocks in reading view with titles, line numbers, line highlights, and more.",
+    "repo": "HeekangPark/obsidian-hk-code-block"
+  },
+  {
+    "id": "ring-a-secretary",
+    "name": "Ring a secretary",
+    "author": "vorotamoroz",
+    "description": "Yet another ChatGPT-powered digital secretary.",
+    "repo": "vrtmrz/ring-a-secretary"
+  },
+  {
+    "id": "latex-matrices",
+    "name": "LaTeX Matrices",
+    "author": "Daniele Susino",
+    "description": "Speed up LaTeX matrices writing.",
+    "repo": "Deltekk/Obsidian-Latex-Matrices"
+  },
+  {
+    "id": "pivotal-tracker-integration",
+    "name": "Pivotal Tracker Integration",
+    "description": "Pull stories, bugs, chores from Pivotal Tracker.",
+    "author": "jondeates",
+    "repo": "JonnyDeates/obsidian-pivotal-tracker-integration-plugin"
+  },
+  {
+    "id": "text2anki-openai",
+    "name": "text2anki-openai",
+    "author": "Mani Batra",
+    "description": "Use OpenAI to generate flashcards from text and add them to Anki.",
+    "repo": "manibatra/obsidian-text2anki-openai"
+  },
+  {
+    "id": "ultimate-todoist-sync",
+    "name": "Ultimate Todoist Sync",
+    "description": "Todoist task synchronization.",
+    "author": "HeroBlackInk",
+    "repo": "HeroBlackInk/ultimate-todoist-sync-for-obsidian"
+  },
+  {
+    "id": "crossbow",
+    "name": "Crossbow",
+    "description": "Find backlinks in your notes.",
+    "author": "shoedler",
+    "repo": "shoedler/crossbow"
+  },
+  {
+    "id": "image-ocr",
+    "name": "Image OCR",
+    "description": "Run OCR on images and paste the result in the description.",
+    "author": "kaffarell",
+    "repo": "kaffarell/obsidian-tesseract-ocr"
+  },
+  {
+    "id": "gpt-liteinquirer",
+    "name": "GPT-LiteInquirer",
+    "description": "Experience OpenAI ChatGPT assistance, drafting content without interrupting your creative flow.",
+    "author": "ittuann",
+    "repo": "ittuann/obsidian-gpt-liteinquirer-plugin"
+  },
+  {
+    "id": "confluence-integration",
+    "name": "Confluence Integration",
+    "author": "andymac4182",
+    "description": "Publish Markdown content to Atlassian Confluence. It supports some Obsidian Markdown extensions for richer content.",
+    "repo": "markdown-confluence/obsidian-integration"
+  },
+  {
+    "id": "github-issue-augmentation",
+    "name": "GitHub Issue Augmentation",
+    "author": "samprintz",
+    "description": "Augment GitHub issue IDs.",
+    "repo": "samprintz/obsidian-issue-augmentation-plugin"
+  },
+  {
+    "id": "persistent-links",
+    "name": "Persistent Links",
+    "author": "Ivan Lednev",
+    "description": "Automatically repair internal links to blocks and headings when moving them between files.",
+    "repo": "ivan-lednev/obsidian-persistent-links"
+  },
+  {
+    "id": "linked-data-helper",
+    "name": "Linked Data Helper",
+    "author": "kometenstaub",
+    "description": "Prepare data needed by Linked Data Vocabularies.",
+    "repo": "kometenstaub/linked-data-helper"
+  },
+  {
+    "id": "show-diff",
+    "name": "Show Diff",
+    "author": "Ivan Lednev",
+    "description": "Render Git diffs in your notes.",
+    "repo": "ivan-lednev/obsidian-automatic-changelog"
+  },
+  {
+    "id": "markdoc",
+    "name": "Markdoc",
+    "author": "Maciej Jur",
+    "description": "Basic support for Markdoc files.",
+    "repo": "kamoshi/obsidian-markdoc"
+  },
+  {
+    "id": "android-nomedia",
+    "name": "Android nomedia",
+    "author": "JakeisAwesome",
+    "description": "Hide media from your vault on Android devices by adding the 'nomedia' file to each folder.",
+    "repo": "calomancer/android.nomedia"
+  },
+  {
+    "id": "ketcher",
+    "name": "Ketcher",
+    "author": "Yulei Chen",
+    "description": "View or draw chemical structures and reactions using Ketcher.",
+    "repo": "yulei-chen/obsidian-ketcher"
+  },
+  {
+    "id": "auto-hide-cursor",
+    "name": "Auto Hide Cursor",
+    "author": "Mo Ismat",
+    "description": "Hide the cursor when scrolling and show it again when moving the mouse.",
+    "repo": "jmxo/obsidian-auto-hide-cursor"
+  },
+  {
+    "id": "pubscale",
+    "name": "PubScale",
+    "author": "piriwata",
+    "description": "Seamlessly sync Markdown notes into PlanetScale tables.",
+    "repo": "piriwata/pubScale"
+  },
+  {
+    "id": "rofi-helper",
+    "name": "Rofi Helper",
+    "description": "Add a leaf ID parameter to the URI protocol for switching between open tabs with Rofi. A sample Rofi script is included.",
+    "author": "digitalsignalperson",
+    "repo": "digitalsignalperson/obsidian-rofi-helper"
+  },
+  {
+    "id": "plugin-manager",
+    "name": "Plugin Manager",
+    "description": "Extend plugin management.",
+    "author": "ohm-en",
+    "repo": "ohm-en/obsidian-plugin-manager"
+  },
+  {
+    "id": "better-mathjax",
+    "name": "Better MathJax",
+    "author": "GreasyCat",
+    "description": "Math autocompletion and customizable snippets.",
+    "repo": "greasycat/BetterMathjax"
+  },
+  {
+    "id": "brain",
+    "name": "brAIn",
+    "author": "lusob",
+    "description": "A ChatGPT powered chatbot specifically focused on question answering over your vault notes.",
+    "repo": "lusob/obsidian-brain"
+  },
+  {
+    "id": "sync-google-calendar",
+    "name": "Sync Google Calendar",
+    "author": "Dexin Qi",
+    "description": "Synchronize events from Google Calendar and manage them like tasks.",
+    "repo": "dexin-qi/obsidian-sync-calendar"
+  },
+  {
+    "id": "share-to-cubox",
+    "name": "Share to Cubox",
+    "description": "Share notes to Cubox.",
+    "author": "Redwinam",
+    "repo": "Redwinam/obsidian-cubox"
+  },
+  {
+    "id": "dendron-tree",
+    "name": "Dendron Tree",
+    "author": "Levi Rizki Saputra",
+    "description": "Add tree for exploring Dendron note.",
+    "repo": "levirs565/obsidian-dendron-tree"
+  },
+  {
+    "id": "silicon",
+    "name": "Silicon AI",
+    "author": "deepfates",
+    "description": "Add some intelligence to your notes with Silicon AI.",
+    "repo": "deepfates/silicon"
+  },
+  {
+    "id": "mermaid-helper",
+    "name": "Mermaid.js Helper (OMH)",
+    "description": "Additional commands for mermaid.js workflow and more.",
+    "author": "Francesco Di Cursi",
+    "repo": "FrancescoDiCursi/Mermaid.js-Helper-OMH-plugin"
+  },
+  {
+    "id": "blur",
+    "name": "Blur",
+    "description": "Create obfuscated blocks of text.",
+    "author": "@gapmiss",
+    "repo": "gapmiss/blur"
+  },
+  {
+    "id": "hamsterbase",
+    "name": "HamsterBase Official",
+    "author": "HamsterBase",
+    "description": "Official HamsterBase integration.",
+    "repo": "hamsterbase/obsidian-hamsterbase"
+  },
+  {
+    "id": "note-archiver",
+    "name": "Note archiver",
+    "author": "thenomadlad",
+    "description": "Tools to archive your notes in another folder.",
+    "repo": "thenomadlad/obsidian-note-archiver"
+  },
+  {
+    "id": "iconoir-icons",
+    "name": "Iconoir Icons",
+    "author": "@gapmiss",
+    "description": "Create and display customized SVG Iconoir icons.",
+    "repo": "gapmiss/iconoir-icons"
+  },
+  {
+    "id": "file-include",
+    "name": "File Include",
+    "author": "Till Hoffmann",
+    "description": "Include or embed files in Obsidian Markdown.",
+    "repo": "tillahoffmann/obsidian-file-include"
+  },
+  {
+    "id": "vault-chat",
+    "name": "Vault Chat",
+    "author": "Exo Ascension",
+    "description": "A ChatGPT bot trained on your vault notes. Ask your AI questions about your own thoughts and ideas!",
+    "repo": "exoascension/vault-chat"
+  },
+  {
+    "id": "mermaid-themes",
+    "name": "Mermaid Themes",
+    "description": "Alternate support for mermaid.js that supports theming and customization.",
+    "author": "jvsteiner",
+    "repo": "jvsteiner/mermaid-themes"
+  },
+  {
+    "id": "html-server",
+    "name": "Html Server",
+    "author": "Pr0dt0s",
+    "description": "Spin up a local http server to access your vault via a web browser.",
+    "repo": "Pr0dt0s/obsidian-html-server"
+  },
+  {
+    "id": "cloudinary",
+    "name": "Cloudinary",
+    "description": "Upload content (images, videos, audio) to Cloudinary and insert (copy or drag both) them into your notes.",
+    "author": "Uday Samsani, Jordan Handy",
+    "repo": "uday-samsani/obsidian-cloudinary"
+  },
+  {
+    "id": "movie-obsidian",
+    "name": "Movie",
+    "author": "Onur Ayçiçek",
+    "description": "Search movies info and trailers.",
+    "repo": "onuraycicek/obsidian-movie"
+  },
+  {
+    "id": "markdown-link-space-encoder",
+    "name": "Markdown Link Space Encoder",
+    "author": "Ron Kosova",
+    "description": "Automatically encode spaces to %20 in Markdown-style links.",
+    "repo": "rkosova/obsidian-markdown-link-space-encoder"
+  },
+  {
+    "id": "markdown-blogger",
+    "name": "Markdown Blogger",
+    "author": "Alexa Fazio",
+    "description": "Push Markdown notes to your local blog, portfolio, or static site. Works with Astro.js, Next.js, and any other framework configured to render Markdown pages.",
+    "repo": "afazio1/obsidian-markdown-blogger"
+  },
+  {
+    "id": "editor-width-slider",
+    "name": "Editor Width Slider",
+    "author": "@MugishoMp",
+    "description": "Customize Obsidian's editor width with a slider for a tailored editing experience.",
+    "repo": "MugishoMp/obsidian-editor-width-slider"
+  },
+  {
+    "id": "markdown-tree",
+    "name": "Markdown Tree",
+    "author": "carvah",
+    "description": "Create a beautiful and intuitive directory tree using Markdown-oriented code style using tabs, spaces and enters.",
+    "repo": "carvah/markdown-tree-plugin"
+  },
+  {
+    "id": "auto-front-matter",
+    "name": "Auto Front Matter",
+    "author": "conorzhong",
+    "description": "Auto update front matter.",
+    "repo": "conorzhong/obsidian-auto-front-matter"
+  },
+  {
+    "id": "emoji-tags-titler",
+    "name": "EmoTagsTitler",
+    "author": "Cyfine",
+    "description": "Add the emojis contained in the tags to the beginning of the note title.",
+    "repo": "Cyfine/EmoTagsTitler"
+  },
+  {
+    "id": "advanced-random-note",
+    "name": "Advanced Random Note",
+    "author": "Karsten Finderup Pedersen",
+    "description": "Create commands from custom queries to open random notes.",
+    "repo": "karstenpedersen/obsidian-advanced-random-note"
+  },
+  {
+    "id": "badges",
+    "name": "Badges",
+    "author": "@gapmiss",
+    "description": "Add inline badges/callouts to notes.",
+    "repo": "gapmiss/badges"
+  },
+  {
+    "id": "style-importer",
+    "name": "Style Importer",
+    "description": "Import a stylesheet from a URL into your snippets folder.",
+    "author": "Josh Rouwhorst",
+    "repo": "joshrouwhorst/style-importer"
+  },
+  {
+    "id": "apl-render",
+    "name": "APL Render",
+    "author": "my99n",
+    "description": "Render APL syntax.",
+    "repo": "vzsky/apl-obsidian"
+  },
+  {
+    "id": "guid-front-matter",
+    "name": "Add an ID to the front matter",
+    "author": "llimllib",
+    "description": "Add a globally unique ID to every Markdown document's frontmatter.",
+    "repo": "llimllib/obsidian-guid-plugin"
+  },
+  {
+    "id": "due-when",
+    "name": "Due When",
+    "author": "Andy Baxter",
+    "description": "Add shortcuts to insert due dates for end of this week or end of next week.",
+    "repo": "andrewbaxter439/due-when"
+  },
+  {
+    "id": "style-text",
+    "name": "Style Text",
+    "author": "Juanjo Arranz",
+    "description": "Apply custom CSS styles to selected text in your notes.",
+    "repo": "juanjoarranz/style-text-obsidian-plugin"
+  },
+  {
+    "id": "notes-dater",
+    "name": "Notes dater",
+    "author": "Paul Treanor",
+    "description": "Add created on and last updated on dates of the active note to the status bar.",
+    "repo": "PaulTreanor/notes-dater"
+  },
+  {
+    "id": "vault-2-book",
+    "name": "Vault 2 Book",
+    "description": "Convert your notes to a book creating a single file containing all the notes linked.",
+    "author": "Mitra98t",
+    "repo": "Mitra98t/vault2book-plugin"
+  },
+  {
+    "id": "markdown-chords",
+    "name": "Markdown Chords",
+    "description": "Add musical chord notation and chord diagrams for stringed instruments (e.g. guitar) in Markdown. Supports chords in any Western scale/mode, including extended jazz chords.",
+    "author": "David Hunt",
+    "repo": "dnotes/obsidian-markdown-chords"
+  },
+  {
+    "id": "laws-of-form",
+    "name": "Laws of Form",
+    "author": "Kevin German",
+    "description": "Create, manage and display Laws of Form expressions like ((a)) (b) = a (b).",
+    "repo": "Kevger/obsidian-laws-of-form"
+  },
+  {
+    "id": "notes-sync-share",
+    "name": "Notes Sync Share",
+    "author": "Alt-er",
+    "description": "Sync and share (publish) your notes in your own private service.",
+    "repo": "Alt-er/obsidian-sync-share"
+  },
+  {
+    "id": "memorization",
+    "name": "Memorization",
+    "author": "Joseph Cochran",
+    "description": "Generate study index notes using a spaced repetition algorithm (SM-2).",
+    "repo": "nwindian/Memorization-Plugin"
+  },
+  {
+    "id": "markdown-sync-scroll",
+    "name": "Markdown Sync Scroll",
+    "author": "ProjectXero",
+    "description": "Allow two linked Markdown views to scroll synchronously.",
+    "repo": "XeroAlpha/markdown-sync-scroll"
+  },
+  {
+    "id": "ruled-template",
+    "name": "Ruled template",
+    "author": "YPetremann",
+    "description": "Use templates based on rules when creating a new file.",
+    "repo": "YPetremann/obsidian-ruled-template"
+  },
+  {
+    "id": "ai-tools",
+    "name": "AI Tools",
+    "author": "solderneer",
+    "description": "Adding powerful semantic search, generative answers, and other AI tools, using Supabase + OpenAI.",
+    "repo": "solderneer/obsidian-ai-tools"
+  },
+  {
+    "id": "oblogger",
+    "name": "oblogger",
+    "author": "loftTech",
+    "description": "Tag explorer and frontmatter logger.",
+    "repo": "loftTech/obsidian-oblogger"
+  },
+  {
+    "id": "zettelgpt",
+    "name": "ZettelGPT",
+    "author": "Overraddit",
+    "description": "Effortlessly generate context-aware answers from ChatGPT, while maintaining a visually clear and organized conversation history.",
+    "repo": "OverRaddit/ZettelGPT"
+  },
+  {
+    "id": "markdown-to-slack-message",
+    "name": "Markdown to Slack Message",
+    "description": "Convert a Markdown note to the Slack message blocks that enable you to send to Slack.",
+    "author": "Woongshik Choi",
+    "repo": "idreamer/markdown-to-slack-message"
+  },
+  {
+    "id": "micro-templates",
+    "name": "Micro templates",
+    "description": "Flexible embedded micro templates powered by Javascript functions.",
+    "author": "epszaw",
+    "repo": "epszaw/obsidian-micro-templates"
+  },
+  {
+    "id": "link-tree",
+    "name": "Link Tree",
+    "author": "Joshua Tazman Reinier",
+    "description": "View file links and backlinks as a recursively expandable, filterable list with editable text, combining the structure of outliners like Dynalist & WorkFlowy with the flexibility of Obsidian.",
+    "repo": "j-palindrome/obsidian-link-tree"
+  },
+  {
+    "id": "custom-list-character",
+    "name": "Custom list character",
+    "author": "Lilian POULIQUEN",
+    "description": "Choose the character to use when creating a bullet list between '-', '*' and '+'.",
+    "repo": "lilian-pouliquen/obsidian-custom-list-character"
+  },
+  {
+    "id": "fantasy-name",
+    "name": "Fantasy name generator",
+    "author": "Lukewh",
+    "description": "Insert a random fantasy name.",
+    "repo": "Lukewh/fantasy-name"
+  },
+  {
+    "id": "tag-many",
+    "name": "TagMany",
+    "description": "Add the same tag(s) to multiple notes in a folder (optionally including subfolders) at once.",
+    "author": "Joshua Martius",
+    "repo": "joshua-martius/tagmany"
+  },
+  {
+    "id": "better-comment-toggle",
+    "name": "Better Comment Toggle",
+    "author": "Gino Valente",
+    "description": "Improved comment toggling.",
+    "repo": "MrGVSV/obsidian-better-comment-toggle"
+  },
+  {
+    "id": "mini-toolbar",
+    "name": "Mini Toolbar",
+    "author": "AidenLx & Boninall",
+    "description": "Mini context toolbar in editor.",
+    "repo": "Quorafind/Obsidian-Mini-Toolbar"
+  },
+  {
+    "id": "syncftp",
+    "name": "SyncFTP",
+    "description": "Connect to an SFTP and push/pull file changes to it.",
+    "author": "Alex Donnan",
+    "repo": "alex-donnan/SyncFTP"
+  },
+  {
+    "id": "fill-in-the-blank",
+    "name": "Fill in the Blank (FITB)",
+    "author": "Shawn McGee",
+    "description": "Use --magic-- to render inline text as blank line(s) instead.",
+    "repo": "mister-mcgee/obsidian-fill-in-the-blank"
+  },
+  {
+    "id": "inline-code-highlight",
+    "name": "InlineCodeHighlight",
+    "author": "Dimava",
+    "description": "Highlight inline `'md **code**` blocks as well as you do the ```md **big**``` ones.",
+    "repo": "Dimava/inline-code-highlight"
+  },
+  {
+    "id": "touchbar-macros",
+    "name": "Touch Bar Macros",
+    "author": "Frostplexx",
+    "description": "Run custom macros from your Mac's Touch Bar.",
+    "repo": "frostplexx/obsidian-touchbar-macros"
+  },
+  {
+    "id": "obsidiosaurus",
+    "name": "Obsidiosaurus",
+    "author": "CIMSTA",
+    "description": "A bridge from your vault to Docusaurus.",
+    "repo": "CIMSTA/obsidiosaurus"
+  },
+  {
+    "id": "gtd-no-next-step",
+    "name": "GTD No Next Step",
+    "description": "Add a badge to Getting Things Done (GTD) \"project\" files with no defined next step.",
+    "author": "Tobias Davis",
+    "repo": "saibotsivad/obsidian-gtd-no-next-step"
+  },
+  {
+    "id": "safe-filename-linter",
+    "name": "Safe Filename Linter",
+    "author": "sneaky-foxes",
+    "description": "Lint filenames for invalid or troublesome characters.",
+    "repo": "sneakyfoxes/obsidian-safe-filename-linter"
+  },
+  {
+    "id": "archwiki-reader",
+    "name": "ArchWiki Reader",
+    "author": "Lucy Gschwantner",
+    "description": "Read any ArchWiki page.",
+    "repo": "lucifayr/archwiki-obsidian"
+  },
+  {
+    "id": "yet-another-obsidian-synchronizer",
+    "name": "Yet Another Obsidian Synchronizer",
+    "author": "Mahyar Mirrashed",
+    "description": "Use Git to synchronize your vault contents across devices.",
+    "repo": "mahyarmirrashed/yaos"
+  },
+  {
+    "id": "finnish-spellcheck",
+    "name": "Finnish Spellcheck",
+    "author": "Anto Keinänen",
+    "description": "Spellchecker for the Finnish language using Voikko. / Oikolukija suomenkielellä, joka hyödyntää Voikkoa.",
+    "repo": "antoKeinanen/obsidian-finnish-spellcheck"
+  },
+  {
+    "id": "codeblock-tabs",
+    "name": "CodeBlock Tabs",
+    "author": "Jemin Mau",
+    "description": "Create tab group for contiguous code blocks.",
+    "repo": "JeminMau/Obsidian-CodeBlock-Tabs"
+  },
+  {
+    "id": "mdx",
+    "name": "MDX",
+    "author": "Yulei Chen",
+    "description": "Preview MDX in Obsidian, with support for Code Hike.",
+    "repo": "yulei-chen/obsidian-mdx"
+  },
+  {
+    "id": "waka_time_box",
+    "name": "Waka time box",
+    "author": "complexzeng",
+    "description": "Show daily coding activity from WakaTime.",
+    "repo": "simonla/obsidian_waka_box"
+  },
+  {
+    "id": "codename",
+    "name": "Codename",
+    "author": "dstack",
+    "description": "Solve the hardest problem: naming things.",
+    "repo": "dstack/obsidian-codename"
+  },
+  {
+    "id": "speech2text-helper",
+    "name": "Speech To Text Keyboard Helper",
+    "author": "mwoz123",
+    "description": "Make Google Speech to Text on Android available from the command palette.",
+    "repo": "mwoz123/speech-to-text-keyboard-helper"
+  },
+  {
+    "id": "uncheck-all",
+    "name": "Uncheck All",
+    "author": "Shahar Har-Shuv",
+    "description": "Uncheck all checkboxes in the current note using one command.",
+    "repo": "ShacharHarshuv/obsidian-uncheck-all"
+  },
+  {
+    "id": "quicknote",
+    "name": "Quick note",
+    "author": "James Greenhalgh MBCS",
+    "description": "Create a quick note in a floating window (on command or by right-clicking the Obsidian app icon).",
+    "repo": "jamesgreenblue/obsidian-quicknote"
+  },
+  {
+    "id": "multi-tag",
+    "name": "Multi Tag",
+    "author": "fez-github",
+    "description": "Add tags to multiple notes at once. Either right-click a folder, or select multiple notes and right-click the selection.",
+    "repo": "technohiker/obsidian-multi-tag"
+  },
+  {
+    "id": "ai-research-assistant",
+    "name": "AI Research Assistant",
+    "author": "Interweb Alchemy",
+    "description": "A Prompt Engineering research utility for generative AI models like OpenAI's ChatGPT that facilitates archiving and searching conversations and live editing a conversation's context/memory.",
+    "repo": "InterwebAlchemy/obsidian-ai-research-assistant"
+  },
+  {
+    "id": "red-pen",
+    "name": "Red Pen",
+    "author": "Lucas Melin",
+    "description": "Red Pen acts as a proofreader for your writing.",
+    "repo": "lucasmelin/red-pen"
+  },
+  {
+    "id": "data-entry",
+    "name": "Data Entry",
+    "author": "Wayne Van Son",
+    "description": "Create forms that save data simply; the data view of data entry.",
+    "repo": "waynevanson/data-entry-obsidian-plugin"
+  },
+  {
+    "id": "attachment-manager",
+    "name": "Attachment Manager",
+    "author": "chenfeicqq",
+    "description": "Attachment Manager: Attachment folder name binding note name, automatically rename, automatically delete, show/hide.\n附件管理器：附件文件夹名称绑定笔记名、自动重命名、自动删除、显示/隐藏。",
+    "repo": "chenfeicqq/obsidian-attachment-manager"
+  },
+  {
+    "id": "gnome-terminal-loader",
+    "name": "Gnome Terminal Loader",
+    "author": "David Carmichael",
+    "description": "Sidebar action icons to quickly open the Gnome Terminal or to have the Gnome Terminal run a Python module.",
+    "repo": "CheeseCake87/gnome-terminal-loader"
+  },
+  {
+    "id": "chatgpt-definitions",
+    "name": "ChatGPT Definition",
+    "author": "julix14",
+    "description": "Let your AI assistant ChatGPT define words and concepts for you.",
+    "repo": "julix14/chatGPT-Obsidian"
+  },
+  {
+    "id": "postfix",
+    "name": "Postfix",
+    "author": "Bhagya Nirmaan Silva (@bhagyas)",
+    "description": "Use postfix completions to automatically format text.",
+    "repo": "bhagyas/obsidian-postfix-plugin"
+  },
+  {
+    "id": "excalidraw-cn",
+    "name": "Excalidraw CN",
+    "author": "Korbin Zhao",
+    "description": "Excalidraw supporting Chinese hand write font by default.",
+    "repo": "korbinzhao/obsidian-excalidraw-cn-plugin"
+  },
+  {
+    "id": "battlesnake-viewer",
+    "name": "BattleSnake Board Viewer",
+    "author": "EnderInvader",
+    "description": "Render BattleSnake positions diagrams in note preview.",
+    "repo": "EnderInvader/battlesnake-viewer"
+  },
+  {
+    "id": "floccus-bookmarks-to-markdown",
+    "name": "Floccus Bookmarks to Markdown",
+    "author": "mddevils",
+    "description": "Import and convert your bookmarks from Floccus.",
+    "repo": "mddevils/floccus-bookmarks-to-markdown"
+  },
+  {
+    "id": "writeas-publisher",
+    "name": "Writeas Blog Publisher",
+    "author": "encima",
+    "description": "Publish notes to any write.as blogs you own.",
+    "repo": "encima/obsidian-writeas-plugin"
+  },
+  {
+    "id": "mlir-syntax-highlight",
+    "name": "MLIR Syntax Highlight",
+    "description": "Show syntax highlighing for MLIR in code blocks the editor.",
+    "author": "Lewuathe",
+    "repo": "Lewuathe/obsidian-mlir-syntax-highlight"
+  },
+  {
+    "id": "spreadsheets",
+    "name": "Spreadsheets",
+    "author": "Divam Gupta",
+    "description": "Create and edit advanced spreadsheets. Rich formatting, formulas, cells, filtering and more!",
+    "repo": "divamgupta/obsidian-spreadsheets"
+  },
+  {
+    "id": "ticktick",
+    "name": "TickTick",
+    "author": "Viduy Cheung",
+    "description": "Check and create tasks in TickTick.",
+    "repo": "viduycheung/ticktick-obsidian"
+  },
+  {
+    "id": "math-booster",
+    "name": "LaTeX-like Theorem & Equation Referencer",
+    "author": "Ryota Ushio",
+    "description": "A powerful indexing & referencing system for theorems & equations in your vault. Bring LaTeX-like workflow into Obsidian with theorem environments, automatic equation numbering, and more.",
+    "repo": "RyotaUshio/obsidian-latex-theorem-equation-referencer"
+  },
+  {
+    "id": "codeblock-template",
+    "name": "Codeblock Template",
+    "author": "Super10",
+    "description": "Reuse content within code blocks, with the ability to use variables.",
+    "repo": "sylcool/obsidian-codeblock-template"
+  },
+  {
+    "id": "2hop-links-plus",
+    "name": "2Hop Links Plus",
+    "author": "Tokuhiro Matsuno, L7Cy",
+    "description": "Related links up to 2 hops away are displayed in a card format, allowing for easy browsing through connections between notes. Each card contains a preview of the corresponding note.",
+    "repo": "L7Cy/obsidian-2hop-links-plus"
+  },
+  {
+    "id": "pickly-page-blend",
+    "name": "Pickly PageBlend",
+    "author": "Dmitrii Mitrichev",
+    "description": "Publish your notes in one click.",
+    "repo": "dmitrichev/pickly-page-blend"
+  },
+  {
+    "id": "workbooks",
+    "name": "Workbooks",
+    "author": "Gabriele Cannata",
+    "description": "Work with spreadsheets inside your notes.",
+    "repo": "Canna71/obsidian-sheets"
+  },
+  {
+    "id": "template-search-library",
+    "name": "Search Templates Library",
+    "author": "Pentchaff",
+    "description": "Save search templates for future re-use.",
+    "repo": "Pentchaff/obsidian-search-library"
+  },
+  {
+    "id": "url-display",
+    "name": "URL Display",
+    "author": "Stephanie Lin",
+    "description": "Extract and display external URLs of the note.",
+    "repo": "lin-stephanie/obsidian-url-display"
+  },
+  {
+    "id": "expiration-date-tracker",
+    "name": "Expiration-Date-Tracker",
+    "author": "Marius Wörfel",
+    "description": "Keep track of all expiration dates, for example, for your groceries.",
+    "repo": "Raboro/obsidian-expiration-date-tracker-plugin"
+  },
+  {
+    "id": "size-history",
+    "name": "Size History",
+    "author": "Piotr Borowski",
+    "description": "Admire the growth of your vault with a \"hand-drawn\" chart.",
+    "repo": "pbrw/obsidian-size-history"
+  },
+  {
+    "id": "canvas-send-to-back",
+    "name": "Canvas Send to Back",
+    "author": "Zachatoo",
+    "description": "Move cards in canvas to the top or behind all other cards.",
+    "repo": "Zachatoo/obsidian-canvas-send-to-back"
+  },
+  {
+    "id": "contentful-publisher",
+    "name": "Contentful Publisher",
+    "author": "Ziya Fenn",
+    "description": "Manage your Contentful content.",
+    "repo": "ziyafenn/obsidian-contentful-publisher"
+  },
+  {
+    "id": "copy-metadata",
+    "name": "Copy Metadata",
+    "author": "wenlzhang",
+    "description": "Copy file metadata, e.g., creation time, to clipboard. Insert copied metadata to file name.",
+    "repo": "wenlzhang/obsidian-copy-metadata"
+  },
+  {
+    "id": "text-conversions",
+    "name": "Text Conversions",
+    "author": "Juan D Frias",
+    "description": "Perform various text conversions on the selected text.",
+    "repo": "ironsigma/obsidian-text-conversions"
+  },
+  {
+    "id": "next-link",
+    "name": "Next Link",
+    "author": "Juan Luque",
+    "description": "Jump quickly between note links.",
+    "repo": "jdluque/next-link"
+  },
+  {
+    "id": "auto-archive",
+    "name": "Auto Archive",
+    "author": "Shane Burke",
+    "description": "Automatically archive notes once they reach a certain age.",
+    "repo": "shanedonburke/obsidian-auto-archive"
+  },
+  {
+    "id": "vocabulary-cards",
+    "name": "Vocabulary Cards",
+    "author": "Eugene Myazin",
+    "description": "An easy way to display vocabulary words as flashcards and as a list.",
+    "repo": "meniam/obsidian-vocabulary-cards"
+  },
+  {
+    "id": "eleven-labs",
+    "name": "Eleven Labs",
+    "author": "Mark Charles",
+    "description": "Turn your notes into text-to-speech audio files with Eleven Labs.",
+    "repo": "veritas1/eleven-labs-obsidian-plugin"
+  },
+  {
+    "id": "html-tabs",
+    "name": "HTML Tabs",
+    "author": "Patrick Tournet",
+    "description": "Create and render Tabs and tab panels in your notes.",
+    "repo": "ptournet/obsidian-html-tabs"
+  },
+  {
+    "id": "anki-sync-plus",
+    "name": "AnkiSync+",
+    "author": "RochaG0",
+    "description": "Integration between Obsidian and Anki.",
+    "repo": "RochaG07/anki-sync-plus"
+  },
+  {
+    "id": "auto-tag",
+    "name": "Auto Tag",
+    "author": "Control Alt",
+    "description": "Easily generate relevant tags for your notes or selected text.",
+    "repo": "CtrlAltFocus/obsidian-plugin-auto-tag"
+  },
+  {
+    "id": "oin-gotoheading",
+    "name": "Go To Heading",
+    "author": "join",
+    "description": "Quickly navigate between headings.",
+    "repo": "oin/obsidian-gotoheading"
+  },
+  {
+    "id": "permalink-opener",
+    "name": "Permalink Opener",
+    "author": "@kepano",
+    "description": "Open URLs based on a permalink or slug in the note properties. Useful with static site generator such as Jekyll, Hugo, Eleventy, etc.",
+    "repo": "kepano/obsidian-permalink-opener"
+  },
+  {
+    "id": "idorecall",
+    "name": "iDoRecall",
+    "author": "dbhandel",
+    "description": "Create recalls from your notes.",
+    "repo": "iDoRecall/idorecall"
+  },
+  {
+    "id": "tag-breakdown-generator",
+    "name": "Tag Breakdown Generator",
+    "author": "Hananoshika Yomaru",
+    "description": "Break down nested tags into multiple parent tags.",
+    "repo": "HananoshikaYomaru/obsidian-tag-generator"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "description": "Enable the usage of Ollama within your notes.",
+    "author": "hinterdupfinger",
+    "repo": "hinterdupfinger/obsidian-ollama"
+  },
+  {
+    "id": "file-tree-generator",
+    "name": "File Tree Generator",
+    "author": "Unarray",
+    "description": "Generate a file tree using callouts.",
+    "repo": "Unarray/file-tree-generator"
+  },
+  {
+    "id": "treefocus",
+    "name": "TreeFocus",
+    "author": "iOSonntag",
+    "description": "Highlight, dim & style your files & folders in the file explorer (navigation) based on predefined or custom rules.",
+    "repo": "iOSonntag/obsidian-plugin-treefocus"
+  },
+  {
+    "id": "typing",
+    "name": "Typing",
+    "author": "Nikita Konodyuk",
+    "description": "Customizable note types.",
+    "repo": "konodyuk/obsidian-typing"
+  },
+  {
+    "id": "magic-calendar",
+    "name": "MagicCalendar",
+    "author": "Vaccarini Lorenzo",
+    "description": "Leverage natural language processing techniques to find calendar events in Markdown notes, seamlessly synchronizing them with a calendar of choice.",
+    "repo": "Vaccarini-Lorenzo/MagicCalendar"
+  },
+  {
+    "id": "tracker-plus",
+    "name": "Tracker+",
+    "author": "GreaterThan (original by pyrochlore)",
+    "description": "Track and visualize data from your notes. Works with Tracker Markdown.",
+    "repo": "greater-than/Obsidian-Tracker-Plus"
+  },
+  {
+    "id": "frontmatter-generator",
+    "name": "Frontmatter generator",
+    "description": "Generate frontmatter for your notes from JSON and JavaScript.",
+    "author": "Hananoshika Yomaru",
+    "repo": "HananoshikaYomaru/Obsidian-Frontmatter-Generator"
+  },
+  {
+    "id": "daily-note-pinner",
+    "name": "Daily Note Pinner",
+    "author": "LukeMT",
+    "description": "Pin the daily note of the present day. Unpin all daily notes of past and future days.",
+    "repo": "lukemt/obsidian-daily-note-pinner"
+  },
+  {
+    "id": "moon-server-publisher",
+    "name": "Moon server publisher",
+    "author": "Roman Provazník",
+    "description": "Publish your notes directly to Moon server instance.",
+    "repo": "Dzoukr/MoonServerObsidianPlugin"
+  },
+  {
+    "id": "remove-empty-folders",
+    "name": "Remove Empty Folders",
+    "author": "fnya",
+    "description": "Easily remove empty folders.",
+    "repo": "fnya/remove-empty-folders"
+  },
+  {
+    "id": "archive-to-single-note",
+    "name": "Archive/trash to single note",
+    "author": "mwoz123",
+    "description": "Create single file archive/trash and merge(archive) old notes with it.",
+    "repo": "mwoz123/archive-to-single-note"
+  },
+  {
+    "id": "md-image-caption",
+    "name": "Markdown Image Caption",
+    "author": "Hananoshika Yomaru",
+    "description": "Generate Markdown-based image captions.",
+    "repo": "HananoshikaYomaru/obsidian-image-caption"
+  },
+  {
+    "id": "title-generator",
+    "name": "Title Generator",
+    "author": "Jascha Ephraim",
+    "description": "Quickly and easily title your notes using OpenAI's GPT-3.5.",
+    "repo": "jaschaephraim/obsidian-title-generator"
+  },
+  {
+    "id": "hexo-auto-updater",
+    "name": "Hexo Auto updater",
+    "author": "Zhenjia Zhou",
+    "description": "Monitor changes in your vault, and automatically commit and push them to your Hexo blog repository.",
+    "repo": "lifeodyssey/obsidian-hexo-auto-update"
+  },
+  {
+    "id": "canvas-llm-extender",
+    "name": "Canvas LLM Extender",
+    "author": "Pasi Saarinen",
+    "description": "Let the OpenAI LLM / GPT add nodes to your canvas for you.",
+    "repo": "Phasip/obsidian-canvas-llm-extender"
+  },
+  {
+    "id": "sync-to-xlog",
+    "name": "sync-to-xlog",
+    "author": "Otto_J",
+    "description": "Push notes to xlog.app.",
+    "repo": "Otto-J/sync-to-xlog"
+  },
+  {
+    "id": "global-markdown-encrypt",
+    "name": "Global Markdown Encryption",
+    "author": "shlemiel",
+    "description": "In-memory AES256-GCM Markdown encryption.",
+    "repo": "shlemiel/globaloe"
+  },
+  {
+    "id": "slackify-note",
+    "name": "Slackify Note",
+    "author": "Jeremy Overman",
+    "description": "Convert a note to Slack-compliant Markdown.",
+    "repo": "jeremyoverman/obsidian-slackify-note"
+  },
+  {
+    "id": "vocabulary-highlighter",
+    "name": "Vocabulary Highlighter",
+    "author": "eatgrass",
+    "description": "Hightlight vocabulary based on the word frequency.",
+    "repo": "eatgrass/obsidian-vocab-highlighter"
+  },
+  {
+    "id": "zettelkasten-outliner",
+    "name": "Zettelkasten Outliner",
+    "author": "Tyler Suzuki Nelson",
+    "description": "A list representation for your Zettelkasten.",
+    "repo": "tylersuzukinelson/zettelkasten-outliner"
+  },
+  {
+    "id": "quick-tagger",
+    "name": "Quick Tagger",
+    "author": "Gorkycreator",
+    "description": "Add and remove tags quickly. Tag search results, bulk tag, and add dedicated buttons/commands for your favorites!",
+    "repo": "Gorkycreator/obsidian-quick-tagger"
+  },
+  {
+    "id": "editor-autofocus",
+    "name": "Editor Autofocus",
+    "author": "Mgussekloo",
+    "description": "Autofocus the editor when opening a new file.",
+    "repo": "mgussekloo/obsidian-editor-autofocus"
+  },
+  {
+    "id": "note-batcher",
+    "name": "Note Batcher",
+    "author": "MrAnyx",
+    "description": "Create all unresolvered links with a single click.",
+    "repo": "MrAnyx/obsidian-note-batcher"
+  },
+  {
+    "id": "file-index",
+    "name": "File Index",
+    "author": "Steffo",
+    "description": "Create a metadata file about the files present in the Vault.",
+    "repo": "Steffo99/obsidian-file-index"
+  },
+  {
+    "id": "edit-mdx",
+    "name": "Edit MDX",
+    "author": "Tim Peters",
+    "description": "Edit and create .mdx files.",
+    "repo": "timppeters/obsidian-edit-mdx"
+  },
+  {
+    "id": "random-numbers-generator",
+    "name": "Random Number Generator",
+    "author": "iRewiewer",
+    "description": "Insert a random number.",
+    "repo": "iRewiewer/obsidian-random-numbers-generator-plugin"
+  },
+  {
+    "id": "short-tab-name",
+    "name": "short tab name",
+    "author": "Shumpei Tanaka",
+    "description": "Set tab name to short for UID user.",
+    "repo": "Shumpei-Tanaka/obsidian-short-tab-name"
+  },
+  {
+    "id": "run",
+    "name": "Run",
+    "author": "Hananoshika Yomaru",
+    "description": "Generate Markdown from dataview query and JavaScript.",
+    "repo": "HananoshikaYomaru/obsidian-run"
+  },
+  {
+    "id": "desci",
+    "name": "Desci",
+    "author": "Taylor Hulsmans",
+    "description": "Web3, IPFS, and Desci integrations.",
+    "repo": "Obsidian-Desci/Obsidian-Desci"
+  },
+  {
+    "id": "datetime-language-changer",
+    "name": "Datetime Language Changer",
+    "author": "Zetab_S",
+    "description": "Customize the language used for datetime formatting by changing moment.js's locale.",
+    "repo": "ZetabS/datetime-language-changer"
+  },
+  {
+    "id": "minio-uploader",
+    "name": "Minio Uploader",
+    "author": "Seebin",
+    "description": "Upload images, videos, audio, PDFs, and other files to Minio OSS.",
+    "repo": "seebin/obsidian-minio-uploader-plugin"
+  },
+  {
+    "id": "sort-frontmatter",
+    "name": "Sort Frontmatter",
+    "author": "Kanzi",
+    "description": "Sort frontmatter recursively.",
+    "repo": "mariomui/obsidian-sort-frontmatter"
+  },
+  {
+    "id": "publish-url",
+    "name": "Publish URL",
+    "author": "Hananoshika Yomaru",
+    "description": "Copy Obsidian Publish URL to the clipboard.",
+    "repo": "HananoshikaYomaru/obsidian-publish-url"
+  },
+  {
+    "id": "3d-graph-new",
+    "name": "3D Graph New",
+    "author": "Hananoshika Yomaru (original by Alexander Weichart)",
+    "description": "A 3D Graph view.",
+    "repo": "HananoshikaYomaru/obsidian-3d-graph"
+  },
+  {
+    "id": "omglol-statuslog-publish",
+    "name": "Omg.publish",
+    "author": "May Meow",
+    "description": "Post selected text to OMG.lol statuslog.",
+    "repo": "MayMeow/obsidian-omglol-statuslog"
+  },
+  {
+    "id": "incomplete-files",
+    "name": "Incomplete files",
+    "author": "Hananoshika Yomaru",
+    "description": "Rule based keep track of your incomplete files.",
+    "repo": "HananoshikaYomaru/obsidian-incomplete-files"
+  },
+  {
+    "id": "custom-note-width",
+    "name": "Custom Note Width",
+    "author": "0skater0",
+    "description": "Effortlessly change the line width of each note individually. Provides multiple ways to customize the experience, making it both efficient and user-friendly to adjust line widths.",
+    "repo": "0skater0/obsidian-custom-note-width"
+  },
+  {
+    "id": "manictime",
+    "name": "ManicTime",
+    "author": "Finkit d.o.o.",
+    "description": "Send the path of the active file to locally installed ManicTime client.",
+    "repo": "manictime/manictime-obsidian"
+  },
+  {
+    "id": "adjacency-matrix-exporter",
+    "name": "Adjacency Matrix Exporter",
+    "author": "danielegrazzini",
+    "description": "Create a numerical adjacency matrix of your vault in two ways: Absolute and Normalized.",
+    "repo": "danielegrazzini/adjacency-matrix-exporter"
+  },
+  {
+    "id": "disk-usage",
+    "name": "Disk Usage",
+    "author": "Promptier",
+    "description": "Measure disk usage for tracking size of folders and file types.",
+    "repo": "Promptier/disk-usage"
+  },
+  {
+    "id": "auto-displaystyle-inline-math",
+    "name": "Auto-\\displaystyle Inline Math",
+    "author": "Ryota Ushio",
+    "description": "Automatically make all inline math \\displaystyle.",
+    "repo": "RyotaUshio/obsidian-auto-displaystyle-inline-math"
+  },
+  {
+    "id": "rendered-block-link-suggestions",
+    "name": "Rendered Block Link Suggestions",
+    "author": "Ryota Ushio",
+    "description": "Upgrade Obsidian's built-in link suggestions with block Markdown rendering.",
+    "repo": "RyotaUshio/obsidian-rendered-block-link-suggestions"
+  },
+  {
+    "id": "desk",
+    "name": "Desk",
+    "author": "David Landry",
+    "description": "A desk to see notes at a glance. Requires Dataview.",
+    "repo": "davidlandry93/obsidian-desk"
+  },
+  {
+    "id": "vim-yank-highlight",
+    "name": "Vim Yank Highlight",
+    "author": "Aleksey Rowan",
+    "description": "Highlight yanked text in Vim mode. Enjoy that subtle animation you've missed so much.",
+    "repo": "aleksey-rowan/obsidian-vim-yank-highlight"
+  },
+  {
+    "id": "custom-save",
+    "name": "Custom save",
+    "author": "Hananoshika Yomaru",
+    "description": "Add custom save actions.",
+    "repo": "HananoshikaYomaru/obsidian-custom-save"
+  },
+  {
+    "id": "smart-title",
+    "name": "Smart Title",
+    "author": "magooup",
+    "description": "Automatically extract tags and aliases from the title.",
+    "repo": "magooup/obsidian-plugin-smart-title"
+  },
+  {
+    "id": "dynamic-line-height-cjk",
+    "name": "Dynamic Line Height for CJK",
+    "author": "Ryota Ushio",
+    "description": "Dynamically adjust line height for lines & paragraphs containing CJK characters.",
+    "repo": "RyotaUshio/obsidian-dynamic-line-height-cjk"
+  },
+  {
+    "id": "vim-im-control",
+    "name": "Vim IM Control",
+    "author": "hideakitai",
+    "description": "Switch input method when `InsertLeave` and `InsertEnter`. Supports macOS, Windows, and Linux.",
+    "repo": "hideakitai/obsidian-vim-im-control"
+  },
+  {
+    "id": "image-helper",
+    "name": "Image Helper",
+    "author": "Chongmyung Park",
+    "description": "Context menu to convert image format in reading view.",
+    "repo": "byfun/obsidian-image-helper"
+  },
+  {
+    "id": "highlight-helper",
+    "name": "Highlight Helper",
+    "author": "Chongmyung Park",
+    "description": "Helper to collect highlights.",
+    "repo": "byfun/obsidian-highlight-helper"
+  },
+  {
+    "id": "intelligence",
+    "name": "Intelligence",
+    "author": "John Mavrick",
+    "description": "OpenAI GPT Assistants functionality",
+    "repo": "ransurf/obsidian-intelligence"
+  },
+  {
+    "id": "storyclock",
+    "name": "Storyclock Viewer",
+    "author": "Jonathan Fisher",
+    "description": "Map timing onto a storyclock. Inspired by Plot Devices Storyclock.",
+    "repo": "jonzfisher/obsidian-chronostory"
+  },
+  {
+    "id": "open-as-md",
+    "name": "open-as-md",
+    "author": "kursad-k",
+    "description": "Edit non-md file types as Markdown files.",
+    "repo": "kursad-k/obsidian-openasmd"
+  },
+  {
+    "id": "additional-icons",
+    "name": "Additional Icons",
+    "author": "Matthew Turk",
+    "description": "Add additional iconsets.",
+    "repo": "matthewturk/obsidian-additional-icons"
+  },
+  {
+    "id": "timeline-schedule",
+    "name": "Timeline Schedule",
+    "author": "Evan Bonsignori",
+    "description": "Inline timelines generated from human-readable time strings, e.g. 'Walk dog (30min)' in a ```schedule codeblock.",
+    "repo": "Ebonsignori/obsidian-timeline-schedule"
+  },
+  {
+    "id": "multi-state-checkbox-switcher",
+    "name": "Multi State CheckBox Switcher",
+    "author": "KubaMiszcz",
+    "description": "Click to handle multistate checkboxes.",
+    "repo": "KubaMiszcz/MultiStateCheckBoxSwitcher"
+  },
+  {
+    "id": "vk-group-notifier",
+    "name": "Vk group notifier",
+    "author": "Filichev.Evgeny",
+    "description": "Track news posts from vk.com groups.",
+    "repo": "filichev-evgeny/obsidianvkupdatenotifier"
+  },
+  {
+    "id": "mathematica-plot",
+    "name": "Mathematica Plot",
+    "author": "Marcos Nicolau",
+    "description": "Render graphs using Wolfram Mathematica code.",
+    "repo": "MarcosNicolau/obsidian-mathematica-plot"
+  },
+  {
+    "id": "arrows-in-md",
+    "name": "Arrows",
+    "author": "artisticat",
+    "description": "Draw arrows across different parts of your notes, similar to on paper.",
+    "repo": "artisticat1/arrows"
+  },
+  {
+    "id": "vn-memory-lane",
+    "name": "MemoryLane",
+    "author": "BangCa",
+    "description": "Relive and celebrate your life's milestones on a personal, interactive timeline. A nostalgic journey through your history with anniversary reminders and cherished memories.",
+    "repo": "bangca85/obsidian-memorylane-plugin"
+  },
+  {
+    "id": "alfonso-money-manager",
+    "name": "Alfonso Money Manager",
+    "author": "SmartLifeGPT Innovation",
+    "description": "Alfonso Money Manager data viewer and financial analytics tool",
+    "repo": "smartlife-gpt/alfonso-money-manager-obsidian"
+  }
+]
